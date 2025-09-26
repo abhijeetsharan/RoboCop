@@ -126,17 +126,17 @@ const Hero = () => {
             </div>
             
             <h1 
-              className="section-title text-3xl sm:text-4xl lg:text-5xl xl:text-6xl leading-tight opacity-0 fade-in" 
+              className="section-title text-3xl sm:text-3xl lg:text-4xl xl:text-5xl leading-tight opacity-0 fade-in" 
               style={{ animationDelay: "0.3s" }}
             >
-              Atlas: Where Code<br className="hidden sm:inline" />Meets Motion
+              Aarovate: Empowering Business<br className="hidden sm:inline" />Transformation with AI
             </h1>
             
             <p 
               style={{ animationDelay: "0.5s" }} 
               className="section-subtitle mt-3 sm:mt-6 mb-4 sm:mb-8 leading-relaxed opacity-0 fade-in text-gray-950 font-normal text-base sm:text-lg"
             >
-              The humanoid companion that learns and adapts alongside you.
+              Tranforming businesses through cutting-edge AI solutions and strategic innovations.
             </p>
             
             <div 

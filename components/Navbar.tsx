@@ -62,8 +62,8 @@ const Navbar = () => {
           />
         </a>
 
-        {/* Desktop Navigation - centered */}
-        <nav className="hidden md:flex space-x-8 absolute left-1/2 transform -translate-x-1/2">
+        {/* Desktop Navigation - right aligned */}
+        <nav className="hidden md:flex space-x-8">
           <a 
             href="#" 
             className="nav-link"

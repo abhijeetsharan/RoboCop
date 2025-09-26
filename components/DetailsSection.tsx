@@ -57,7 +57,7 @@ const DetailsSection = () => {
             border: "1px solid #ECECEC"
           }}>
               <h3 className="text-lg sm:text-xl font-display mb-6 sm:mb-8">
-                Precision engineering meets adaptive intelligence
+                Precision engineering meets artificial intelligence
               </h3>
 
               <div className="space-y-4 sm:space-y-6">
